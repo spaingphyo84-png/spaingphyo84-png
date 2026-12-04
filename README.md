@@ -3,8 +3,9 @@
 # Hi there, I'm Su Mo Gyi 👋
 ### 🚀 Tech Coordinator & Project Lead | UI/UX Enthusiast
 
-[![Profile Views](https://komarev.com)](https://github.com)
-[![GitHub Followers](https://shields.io)](https://github.com?tab=followers)
+[![GitHub Followers](https://shields.io)](https://github.com)
+[![Public Repos](https://shields.io)](https://github.com)
+[![Location](https://shields.io)]()
 
 > *"Great code matters, but great coordination delivers."*
 
@@ -21,35 +22,26 @@
 
 ### 🌟 Featured Projects
 
-| Project | Description | Tech |
+| Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| 🏛️ **[MuseumQRCodeSystem](https://github.com/MuseumQRCodeSystem)** | Bilingual (Myanmar/English) Digital Museum Management, Visitor Analytics & QR Label System | `PHP` `MySQL` `Docker` |
-| 🀄 **[chinese-14days](https://github.com/chinese-14days)** | Bilingual 14-day Mandarin Chinese learning web app tailored for Myanmar speakers | `TypeScript` `UI/UX` |
-| ✍️ **[writer-social](https://github.com/writer-social)** | Modern social platform designed for writers and readers | `TypeScript` |
-| ✨ **[login-form](https://github.com/login-form)** | Responsive Glassmorphism login interface with smooth interactions | `HTML` `CSS` `JS` |
+| 🏛️ **[MuseumQRCodeSystem](https://github.com)** | Bilingual (Myanmar/English) Digital Museum Management, Visitor Analytics & QR Label System | `PHP` `MySQL` `Docker` |
+| 🀄 **[chinese-14days](https://github.com)** | Bilingual 14-day Mandarin Chinese learning web app tailored for Myanmar speakers | `TypeScript` `UI/UX` |
+| ✍️ **[writer-social](https://github.com)** | Modern social platform designed for writers and readers | `TypeScript` |
+| ✨ **[login-form](https://github.com)** | Responsive Glassmorphism login interface with smooth interactions | `HTML` `CSS` `JS` |
 
 ---
 
 ### 🧰 Tech Stack & Tools
-<p>
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-  <img src="https://shields.io" />
-</p>
 
----
-
-### 📊 GitHub Overview
-<div align="center">
-  <img height="165em" src="https://vercel.app" />
-  <img height="165em" src="https://vercel.app" />
-</div>
+![UI/UX Design](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![JavaScript](https://shields.io)
+![TypeScript](https://shields.io)
+![PHP](https://shields.io)
+![MySQL](https://shields.io)
+![Docker](https://shields.io)
+![Git](https://shields.io)
 
 ---
 
@@ -59,3 +51,4 @@
 *If you find my projects interesting, feel free to hit the **Follow** button! 🚀*
 
 </div>
+
